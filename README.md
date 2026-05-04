@@ -1,6 +1,6 @@
 CPP Old Projects Archive
 
-This repository contains my early C++ Object-Oriented Programming projects built during my learning journey (2025–2026).
+This repository contains my early C++ Object-Oriented Programming projects built during my learning journey (2025)
 
 These projects are stored in separate repositories and listed below:
 
